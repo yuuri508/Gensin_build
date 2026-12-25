@@ -1,5 +1,11 @@
+# Obsidian workspace
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+
+# Trash
 .trash/
+
+# System files
 .DS_Store
+Thumbs.db
 
