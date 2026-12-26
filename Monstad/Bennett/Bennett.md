@@ -34,9 +34,15 @@
 - hiệu quả nạp > ==🟠250+==
 - tỉ lệ > ==🟠50+== (với kiếm tây phong)
 
+## C) thiên phú
+- nâng max Q (kỹ năng nộ)
+
 # ==🟣III. Team== (tiêu biểu vài đội hình, những team cần ATK, heal)
 
 |dps|sp(sup)|sp(sup)|sp(sup)|
 |:-:|:-:|:-:|:-:|
 |[![[pic/mavuika.webp]]](Natlan/Mavuika/Mavuika)|![[pic/bennet.webp]]|[![[pic/citlali.webp]]](Natlan/Citlali/Citlali)|[![[pic/silonen.webp]]](Natlan/Silonen/Silonen)|
 |[![[pic/arlechino.png]]](Fontain/Arlechino/Arlechino)|![[pic/bennet.webp]]|[![[pic/silonen.webp]]](Natlan/Silonen/Silonen)|[![[pic/citlali.webp]]](Natlan/Citlali/Citlali)|
+
+#sp
+#support

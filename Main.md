@@ -1,8 +1,8 @@
 # 1.[Monstad](Monstad/Monstad)
-# 2.[[Lyue]]
-# 3.[[Inazuma]]
-# 4.[[Sumeru]]
+# 2.[Lyue](Lyue/Lyue)
+# 3.[Inazuma](Inazuma/Inazuma)
+# 4.[Sumeru](Sumeru/Sumeru)
 # 5.[Fontain](Fontain/Fontain)
 # 6.[Natlan](Natlan/Natlan)
 # 7.[snezneya](Snezneya/Snezneya)
-# 7.1 [[snezneya(no rule)]]
+# 7.1 [snezneya(no rule)](snezneya_no_rule/snezneya_no_rule)
