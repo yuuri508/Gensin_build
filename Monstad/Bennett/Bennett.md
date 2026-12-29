@@ -7,7 +7,7 @@
 # ==🟣II. Build==
 ## A) vũ khí
 
-- ==🟡5 sao== : khúc ca nuối đá(trấn [Silonen](Natlan/Silonen/Silonen) ![[pic/silonen.webp|20]]) ![[khuc_ca_nuoi_da.webp|20]] , thiên không kiếm(đồ lệch) ![[pic/thien_khong_kiem.webp|20]] , phong ưng kiếm ![[pic/phong_ung_kiem.webp|20]] , ánh đêm sương mù ![[pic/anh_dem_suong_mu.webp|20]] , xa tội ![[pic/xa_toi.webp|25]] ,  thương diệu(trấn [Skirk](Snezneya/Skirk/Skirk) ![[pic/skirk.webp|20]]) ![[pic/thuong_dieu.webp|25]]
+- ==🟡5 sao== : khúc ca nuối đá(trấn [Silonen](Natlan/Silonen/Silonen) ![[pic/silonen.webp|20]]) ![[khuc_ca_nuoi_da.webp|20]] , thiên không kiếm(đồ lệch) ![[pic/thien_khong_kiem.webp|20]] , phong ưng kiếm ![[pic/phong_ung_kiem.webp|20]] , ánh đêm sương mù ![[pic/anh_dem_suong_mu.webp|20]] , xa tội ![[pic/xa_toi.webp|25]] ,  thương diệu(trấn [Skirk](Skirk.md) ![[pic/skirk.webp|20]]) ![[pic/thuong_dieu.webp|25]]
 
 - ==🟠4 sao== : ==🔴tây phong kiếm(ưu tiên)== ![[pic/tay_phong_kiem.webp|20]] , kiếm gỗ ![[pic/kiem_go.webp|20]]
 
