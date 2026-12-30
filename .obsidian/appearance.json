@@ -1,4 +1,6 @@
 {
   "showRibbon": false,
-  "baseFontSizeAction": false
+  "baseFontSizeAction": false,
+  "theme": "system",
+  "cssTheme": ""
 }

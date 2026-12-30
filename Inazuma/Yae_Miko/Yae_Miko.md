@@ -1,3 +1,5 @@
+![[Yae_Miko.webp]]
+
 # ==🟣I. buff cơ bản==
 
 # ==🟣II. Build==

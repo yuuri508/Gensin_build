@@ -14,5 +14,13 @@
       ],
       "key": "I"
     }
+  ],
+  "rho-network:open": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "U"
+    }
   ]
 }
