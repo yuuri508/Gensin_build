@@ -2,7 +2,7 @@
 
 # ==🟣I. Build==
 ## A) vũ khí
-- ==🟡5 sao==: ==🔴thiên dương rực lửa (trấn)== ![[thien_duong_ruc_lua.png|20]], chiến hùng ca của sói ![[chien_hung_ca_cua_soi.webp|20]], xích giác phá thạch đao ![[xich_giac_pha_thach.webp|20]], phán quyết ([trấn navia](Navia.md)) ![[phan_quyet.png|20]], ==🟠kiếm chó== ![[kiem_cho.webp|20]]
+- ==🟡5 sao==: ==🔴thiên dương rực lửa (trấn)== ![[thien_duong_ruc_lua.webp|20]], chiến hùng ca của sói ![[chien_hung_ca_cua_soi.webp|20]], xích giác phá thạch đao ![[xich_giac_pha_thach.webp|20]], phán quyết ([trấn navia](Navia.md)) ![[phan_quyet.png|20]], ==🟠kiếm chó== ![[kiem_cho.webp|20]]
 
 ## B) tdv(thánh di vật)
 ### - bộ 4

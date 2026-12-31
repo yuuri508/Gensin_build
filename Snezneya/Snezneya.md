@@ -1,9 +1,9 @@
-# 1. [Skirk](Skirk.md)
-# 2.[Danica](Danica.md)
-# 3.[Vesna](Vesna.md)
-# 4.[Vodyanitsa](Vodyanitsa.md)
-# 5.[Valeriy](Valeriy.md)
-# 6.[Odette](Odette.md)
-# 7.[Sandrone](Sandrone.md)
-# 7.[Anastasya](Anastasya.md)
-# 8.[Mitya](Mitya.md)
+# 1. [Skirk](Skirk.md) ![[skirk.webp|40]]
+# 2.[Danica](Danica.md) ![[Danica.webp|40]]
+# 3.[Vesna](Vesna.md) ![[Vesna.webp|40]]
+# 4.[Vodyanitsa](Vodyanitsa.md) ![[Vodyanitsa.webp|40]]
+# 5.[Valeriy](Valeriy.md) ![[Valeriy.webp|40]]
+# 6.[Odette](Odette.md) ![[Odette.webp|40]]
+# 7.[Sandrone](Sandrone.md) ![[Sandrone.webp|40]]
+# 7.[Anastasya](Anastasya.md) ![[anas.webp|40]]
+# 8.[Mitya](Mitya.md) ![[Mitya.webp|40]]

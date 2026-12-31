@@ -2,3 +2,7 @@
 # 2.[Diona](Diona.md) ![[Diona.webp|40]]
 # 3.[Qiqi](Qiqi.md) ![[Qiqi.webp|40]]
 # 4.[Sucrose](Sucrose.md) ![[Sucrose.webp|40]]
+# 5. [Durin](Durin.md) ![[Durin.webp|40]]
+# 6. [Nicole](Nicole.md) ![[Nicole.webp|40]]
+# 7. [Varka](Varka.md) ![[Varka.webp|40]]
+# 8. [Faruzan](Faruzan.md) ![[Faruzan.webp|40]]

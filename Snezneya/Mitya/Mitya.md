@@ -33,7 +33,7 @@
 
 |DPS|SP(SUP)|SP(SUP)|SP(SUP)|
 |:-:|:-:|:-:|:-:|
-|[![[Mitya.webp]]](Mitya.md)|[![[anas.webp]]](Anastasya.md)|[![[Sucrose.webp]]](Sucrose.md)|![[Mitya.webp]]|
+|[![[Mitya.webp]]](Mitya.md)|[![[anas.webp]]](Anastasya.md)|[![[Odette.webp]]](Odette.md)|[![[Danica.webp]]](Danica.md)|
 |[![[Sandrone.webp]]](Sandrone.md)|[![[anas.webp]]](Anastasya.md)|[![[Odette.webp]]](Odette.md)|![[Mitya.webp]]|
 |[![[anas.webp]]](Anastasya.md)|[![[Odette.webp]]](Odette.md)|![[Mitya.webp]]|[![[Danica.webp]]](Danica.md)|
 
