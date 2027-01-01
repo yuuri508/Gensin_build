@@ -1,8 +1,13 @@
 {
   "pluginList": [
+    "sri-kkay/neuralux",
     "7evyr/obsidian-nebula"
   ],
   "pluginSubListFrozenVersion": [
+    {
+      "repo": "sri-kkay/neuralux",
+      "version": "latest"
+    },
     {
       "repo": "7evyr/obsidian-nebula",
       "version": "0.1.6"

@@ -22,5 +22,13 @@
       ],
       "key": "U"
     }
+  ],
+  "neuralux:open": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "Y"
+    }
   ]
 }
