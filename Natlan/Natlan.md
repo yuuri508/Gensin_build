@@ -1,5 +1,5 @@
-# 1.[Silonen](Silonen.md)
-# 2.[Mavuika](Mavuika.md)
-# 3.[Citlali](Citlali.md)
-# 4.[Iansan](Iansan.md)
-# 5.[Varesa](Varesa.md)
+# 1.[Silonen](Silonen.md) ![[silonen.webp|40]]
+# 2.[Mavuika](Mavuika.md) ![[mavuika.webp|40]]
+# 3.[Citlali](Citlali.md) ![[citlali.webp|40]]
+# 4.[Iansan](Iansan.md) ![[iansan.webp|40]]
+# 5.[Varesa](Varesa.md) ![[varesa.webp|40]]
