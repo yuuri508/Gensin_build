@@ -5,4 +5,4 @@
 # 5.[Fontain](Fontain/Fontain)
 # 6.[Natlan](Natlan/Natlan)
 # 7.[snezneya](Snezneya/Snezneya)
-# 7.1 [snezneya(no rule)](snezneya_no_rule/snezneya_no_rule)
+# 7.1 [snezneya(no rule)](Nod_Krai.md)
